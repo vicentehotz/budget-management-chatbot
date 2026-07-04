@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+credentials/*.json
+!credentials/.gitkeep
+data/*
+!data/.gitkeep
+.wwebjs_auth/
+.wwebjs_cache/
+*.log
